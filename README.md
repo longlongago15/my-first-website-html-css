@@ -1,5 +1,56 @@
-# my-first-website-html-css
-html-css-practice-site
+# My First Website
 
-##### Images
-Images are provided by Pakutaso and Pexels.
+A simple website built with HTML and CSS.
+
+HTMLとCSSで作成したシンプルなWebサイトです。
+
+---
+
+## Features
+
+- Simple and clean layout
+
+- シンプルで見やすいレイアウト
+
+---
+
+## Technologies Used
+
+- HTML
+- CSS
+
+---
+
+## Images
+
+Images used in this project are sourced from Pexels and Pakutaso.
+
+このプロジェクトでは、PexelsとPakutasoのフリー素材を使用しています。
+
+---
+
+## Reference
+
+This project was created by following a YouTube tutorial:
+[https://youtu.be/iIJnE8JDOm4?si=WshdKFCVLwW5yv3A]
+
+このプロジェクトは以下のYouTubeチュートリアルを参考に作成しました。
+[https://youtu.be/iIJnE8JDOm4?si=WshdKFCVLwW5yv3A]
+
+---
+
+## Improvements
+
+I made some customizations to the original tutorial, including:
+- Layout adjustments
+- Additional modifications
+
+チュートリアルをもとに、以下の点を自分で改良しました：
+- レイアウトの調整
+- その他のカスタマイズ
+
+---
+
+## Author
+
+- longlongago15
