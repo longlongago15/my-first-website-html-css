@@ -27,6 +27,10 @@ Images used in this project are sourced from Pexels and Pakutaso.
 
 このプロジェクトでは、PexelsとPakutasoのフリー素材を使用しています。
 
+Icons from SVG Repo (CC0)
+
+SVG Repoのアイコンを使用しています（CC0ライセンス）
+
 ---
 
 ## Reference
