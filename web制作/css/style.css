@@ -1,0 +1,152 @@
+@charset "UTF-8"
+
+/*    <link rel="stylesheet" href="css/reset.css">
+これをhtmlの8行目、discription,style.cssの間に入れといて*/
+
+
+;body {
+    font-family: "Hiragino Kaku Gothic Pro",'Meiryo','sans-serif';
+    font-size: 15px;
+    border-top: 20px solid #39b0bb;
+
+}
+
+
+.logo{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.logo a {
+    text-decoration: none;
+    color: #333;
+}
+.logo img{
+    display: inline-block;
+    margin-bottom: 3px;
+}
+
+.logo img{
+    max-width: 30px;
+    max-height: 30px;
+}
+
+.logo p{
+    color: #333;
+}
+.w_inner{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.header ul{
+    display: flex;
+    list-style: none;
+    margin-bottom: 30px;
+}
+.header ul li{
+    flex: 1;
+    text-align: center;
+    border-right: 1px solid #ddd;
+    box-sizing: border-box; /* ボーダー分も幅に含める */
+}
+.header ul li:first-child {
+    border-left: 1px solid #ddd;
+}
+
+.header ul li:first-child{
+    border-left: 1px solid #ddd;
+}
+
+
+.header ul li a{
+    display: block;
+    color: #333;
+    text-decoration: none;
+}
+
+.header_img {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+    text-align: center;
+
+}
+/*.header_img img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+}*/
+
+
+.container_service .service_block{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.container_service .service {
+    width: 380px;
+    text-align: center;
+}
+
+
+.container_service h2 {
+    margin-top: 40px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.container_service .service img {
+    margin: 0 auto 20px;
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    display: block;
+}
+.container_service .service .title {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.container_service .service .explain {
+    margin-bottom: 20px;
+}
+.container_service .service a {
+    background: #39b0bb;
+    text-decoration: none;
+    color: #fff;
+    padding: 15px 20px 12px;
+}
+
+.footer {
+    margin-top: 60px;
+    background: #39b0bb;
+    padding: 5px 0;
+}
+.pp_link {
+    text-align: right;
+    position: relative;
+    top: -30px;   
+}
+.pp_link a {
+    color: #333;
+    text-decoration: none;
+}
+     
+.copy {
+    text-align: center;   /* 中央揃え */
+    color: #fff;
+    font-size: 12px;
+    margin-top: 10px;    /* 上に空間を作る */
+}
+
+.header {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
